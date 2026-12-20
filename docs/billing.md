@@ -1,6 +1,6 @@
-# ChatGPT 扣了两笔钱，怎么查是哪份订阅
+# ChatGPT 会员重复扣费怎么办？查账期、取消续费和申请退款
 
-先找两张收据，把付款渠道、服务周期和入账状态排在一起。两笔金额一样，可能是两份订阅，也可能有一笔尚未入账。确认谁收了哪一笔钱，才知道向谁取消续费或申请退款。
+同一个月扣了两次会员费，先看两笔是否都已入账，再对照收据上的账号和服务日期。如果网页和 App 同时给同一账号续了费，先选定要保留的订阅，到另一个平台取消自动续费。已扣的钱需要另行申请退款。
 
 ## 第一步 · 用两张收据对账
 
@@ -28,4 +28,6 @@
 
 1. 确认要保留哪一份，回另一份的原渠道关闭续订。入口见 [ChatGPT 网页](https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-subscription)、[Apple](https://support.apple.com/zh-cn/118428) 和 [Google Play](https://support.google.com/googleplay/answer/7018481?hl=zh-Hans)。
 2. 保存取消确认和到期日。卸载应用不会替你取消，关闭自动续费也不会自动退回已付款。
-3. 对已入账的重复部分，向对应收款方单独申请核查。在私密支持渠道提供两笔日期、币种、金额和重叠区间。若只有一笔但会员还没生效，改看[付款后的三种状态](./delivery.md)。
+3. 按 [OpenAI 的退款申请说明](https://help.openai.com/zh-hans-cn/articles/7232895-how-do-i-request-a-refund-for-my-chatgpt-subscription)选择入口。Apple App Store 的订单直接向 Apple 申请。网页或 Google Play 的订单，登录被扣费的 ChatGPT 账号后联系 OpenAI 支持。是否能退款要单独审核。
+
+向客服说明两笔交易的日期、币种、金额和重叠区间。只在私密支持渠道提供收据信息。若只有一笔但会员还没生效，改看[付款后的三种状态](./delivery.md)。

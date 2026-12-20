@@ -1,6 +1,6 @@
-# Antigravity 用量排查 · 模型限额和 AI 点数怎么看
+# Google Antigravity 还有 AI 点数，为什么提示额度用完？
 
-Antigravity 提示额度耗尽，AI 点数却还有余额？用两条命令分开查模型限额和点数余额，再看哪项限额先用完、何时恢复。长任务开始前还可以关闭自动扣点，为家人的视频项目保留预算。
+Antigravity 的模型配额和 AI 点数分开计算。用 Google AI Pro 或 Ultra 订阅时，如果关闭了自动扣点，模型配额用完后就得等它重置，即使还有点数也一样。先在命令行用 `/usage` 查重置时间，再用 `/credits` 看余额，别急着充值。
 
 ## 先确认这次任务用哪个账号
 
@@ -21,7 +21,7 @@ Antigravity 提示额度耗尽，AI 点数却还有余额？用两条命令分�
 
 以付费 Pro 为例，基准配额每五小时刷新，同时受每周上限约束。假设五小时额度还剩 30%，周额度已经归零，就要看周限额那一行的重置时间。五小时倒计时结束也无法补回周额度，同组模型还共用这两项限额。
 
-## 任务能等，怎样避免自动扣点
+## 不急着跑完任务，怎么关闭自动扣点？
 
 在桌面端进入 `Settings → Models`，关闭 `Enable AI credit overages`。使用命令行时，输入 `/config`，将 `Use AI Credits` 关闭。这样，当前模型的基准配额用完后，就要等它恢复。开启时，系统可接着消耗符合条件的 AI 点数，配额恢复后优先用回配额。详见 [Google 对配额和超额使用的说明](https://antigravity.google/docs/plans/)。
 
@@ -35,4 +35,4 @@ Antigravity 提示额度耗尽，AI 点数却还有余额？用两条命令分�
 
 「独享」可能只表示约定由一人使用。按 [Google One 家庭共享规则](https://support.google.com/googleone/answer/9004015?hl=zh-Hans)，Antigravity 限额仍由全家共用。复杂任务还可能比简单问答消耗更多额度。Antigravity 官方禁止多人合用、合并或转售个人权益。不要把账号或授权令牌交给别人代跑任务。
 
-继续阅读 [Gemini 家庭共享 · 收到邀请后先查什么](./gemini-sharing.md)
+继续阅读 [Gemini 会员家庭共享，收到邀请后先查什么？](./gemini-sharing.md)
