@@ -1,0 +1,30 @@
+# Claude · Grok 订阅怎么选
+
+经常核对长文档，可以先试 Claude。需要追踪 X 上的原始消息，可以先试 Grok。用同一批任务比较漏项、核实时间和额度，再按收据上的产品名找到取消续费的入口。
+
+## 用两道题做一次对照试用
+
+选两件上周做过的事，保留自己核实过的答案。两边都开新对话，给同样的材料、提示词和截止时间。先试现有功能，遇到无法上传或搜索的情况，单独记下限制。
+
+| 任务 | 提问示例 | 怎么验收 |
+| --- | --- | --- |
+| 比较两版公开招标文件 | 列出交付日期、数量和验收条件的变化，逐项给出新旧原文和 PDF 页码。 | 翻到对应页核对，特别看附表里的数字和单位。 |
+| 追踪一次产品发布 | 找到官方公告和发布者在 X 上的原帖，标出发布时间、开放地区和申请条件。找不到的写明未知。 | 打开每条链接，检查是否把预告当成上线，把转述当成原帖。 |
+
+按 [Claude 文件上传说明](https://support.claude.com/en/articles/8241126-upload-files-to-claude)，101 到 1000 页的 PDF 只提取文字，可截取图表单独再测。[Grok 能搜索公开帖子和网页](https://help.x.com/en/using-x/about-grok)，但会自行判断是否搜索，记得查证出处。
+
+## 哪一份值得付费
+
+把追问、核实和改稿都算进用时。假设每周核对四份文件，Claude 每份快 8 分钟，另有一次发布跟踪，Grok 快 15 分钟。两边都答对时，选 Claude 每周净省 17 分钟。若经常漏掉交付日期，就别让速度决定选择。
+
+还要算上写代码的用量。同一份个人订阅下，[Claude Code 和聊天共用额度](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan)。新版套餐中，[Grok 和 Grok Build 共用每周额度](https://docs.grok.com/x-subscription/usage-limits)，仅限套餐内的自有模型，第三方模型另计费。若常在周中用尽额度，记下要等多久、耽误了哪件事。如果现有额度够用，可以先不升级。
+
+## 取消续费要看哪张收据
+
+| 收据或套餐名称 | 从哪里取消 |
+| --- | --- |
+| Claude 网页版或桌面版 | 在设置里进入 Billing，点 Cancel。[官方建议至少提前 24 小时取消](https://support.claude.com/en/articles/8325617-cancel-your-pro-max-or-ultra-subscription)，已付费权益保留到本期结束。 |
+| 旧版网页订阅 | [SuperGrok](https://docs.grok.com/grok/faq) 在 Grok 的 Billing 管理。[X Premium](https://help.x.com/en/using-x/x-premium) 回 X 的订阅设置处理。 |
+| [The X Subscription](https://docs.grok.com/x-subscription/cancel) | 在 Grok 网页直购就打开控制台的 Billing & invoices，在当前套餐菜单取消。从 X 购买则回 X 操作。 |
+
+收据由 Apple 或 Google Play 开具的，回对应商店管理订阅。通过 Apple 另购的 Grok Build 要单独取消。操作后核对到期日，若仍有两笔续费，按[扣款排查步骤](./billing.md)逐笔查。
