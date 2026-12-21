@@ -1,4 +1,4 @@
-# ChatGPT、Claude、Gemini 订阅指南 · 会员充值和 Gemini 拼车
+# ChatGPT、Claude、Gemini 会员充值 · Gemini 拼车 教程合集
 
 买 AI 会员前，先确认自己要解决什么问题。写代码时额度不够、想给原账号续费、几个人想分摊订阅费，这三种情况要看的条件不同。
 
