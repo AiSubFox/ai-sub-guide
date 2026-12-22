@@ -11,6 +11,8 @@
 | [反重力 Antigravity 拼车](./docs/antigravity.md) | 编程额度、AI 点数和下次重置时间分别怎么看 |
 | [Grok 订阅](./docs/claude-grok.md#哪里可以取消续费) | SuperGrok、X Premium 和统一订阅各在哪里续费或取消 |
 
+需要比较各家报价时，可以查看 [AiSubFox 公开订阅比价目录](https://github.com/AiSubFox/awesome-ai-subs)，或打开 [ChatGPT Plus 比价](https://aisubfox.com/plan/plus)、[Claude Pro 比价](https://aisubfox.com/plan/claude)、[Gemini Pro 比价](https://aisubfox.com/plan/gemini)。先确认本人账号、首购或续费条件及实付总价，再决定购买渠道。
+
 本指南由 [GPTPro](https://gptpro.shop/) 维护。GPTPro 提供第三方 AI 订阅服务，与各产品的官方服务商无隶属关系。
 
 ## Claude 订阅怎么选？
