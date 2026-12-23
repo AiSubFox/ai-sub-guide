@@ -16,6 +16,20 @@
 
 **已有会员**　如果 Claude Code 提示按量计费，先查使用的是会员账号还是开发者控制台。通过 Console 按量付费登录的用户，可在 Claude Code 里运行 `/login`，选回自己的订阅账号。使用 API 密钥的程序仍由 API 账单计费。
 
+### Max 20x 改名后怎么选，API 赠额能抵会员费吗？
+
+2026 年 12 月 23 日核对 [Claude 官方套餐页](https://claude.com/pricing)及 [Ultra 说明](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan)。旧 Max 20x 用户自动迁移至 Ultra，原订阅价格不变；不要用旧名称推断当前用量倍数。
+
+| 网页个人套餐（美元，未含税） | 月付 | 套餐用量 | 每月 API 赠额 |
+| --- | ---: | --- | ---: |
+| Pro | $20 | 基础付费用量 | 无 |
+| Max | $100 | 5 小时及每周用量均为 Pro 的 5 倍 | $100 |
+| Ultra | $200 | 每周用量为 Pro 的 10 倍；已验证账号无 5 小时上限 | $200 |
+
+手机应用内价格可能不同，具体用量仍受产品和模型限制。
+
+API 赠额不是月费折扣，也不是 Claude Code 交互式编程额度。合资格新订户连续订阅 7 天后可在网页 Billing 关联一个 Console 组织申领；额度每月发放、不跨周期累计。可用于 Claude API 等平台服务，不抵扣交互式 Claude Code 或额外用量，也不适用于第三方云平台。若额度耗尽，预购余额或自动充值仍可能产生支出，先检查 Console 账单及自动充值设置。[API 赠额官方条款](https://support.claude.com/en/articles/17154008-monthly-api-credits-for-max-ultra-and-team-plans)。
+
 ## Claude 假日用量活动（2026 年 12 月 22 日核实）
 
 如果正在考虑升级 Max 或 Ultra，先确认本月是否已经享受官方用量活动，再决定是否需要升档。
