@@ -34,3 +34,13 @@ Plus 正在分批启用共享用量，表中列的是启用后的规则。账号
 - **只想加快某个模型**，先查 [OpenAI 的 Pro 档位和速度说明](https://help.openai.com/zh-hans-cn/articles/9793128-about-chatgpt-pro-tiers)。表中的 GPT-6.2 Sol Work 在 Codex 里叫 GPT-6.2 Sol。GPT-6.3 Astra 目前没有 Ultrafast，升到 Pro 500 也无法开启。
 
 核算额外支出可看 [Codex 点数和账单](./codex.md)。
+
+## ChatGPT Pro 送的 API 额度能抵会员费吗？
+
+不能。2026 年 12 月 24 日核对 [OpenAI API 赠额官方说明](https://help.openai.com/en/articles/20001626-api-credits-benefit-for-eligible-chatgpt-subscriptions)：符合资格的 Pro 100、200、500 每个完整月度账期分别可领 $100、$200、$500 API 赠额；Business Standard 每个付费席位 $20、Premium 每席 $100，按工作区合并，月付账期最多 $500。Plus 和免费试用不适用。
+
+- **先确认资格和组织。** 付费订阅满 7 天后，到 ChatGPT「设置 → Billing」查看入口；核对接收赠额的 API 组织名称与 ID。Business 需由符合条件的所有者领取。首期按剩余账期比例发放，未用完不结转。
+- **再查扣费。** 活动赠额本身无需另绑 API 支付卡；赠额用完后会消耗已有的付费 API 余额。若两类余额都用完，官方文档说明会返回 `429 credit_balance_exhausted`。不要把赠额当作消费上限，另查预购余额和自动充值状态。
+- **不要随意解绑。** 每份订阅只能关联一个 API 组织。已有赠额发放时，解绑会失去剩余赠额，并且双方须等本次分配周期结束才能重新关联。它也不提高 ChatGPT 或 Codex 用量、不覆盖 Codex API Key 的费用。
+
+例如，已订 Pro 100、已获得完整 $100 赠额，本期合资格 API 调用实际计价 $30，则可用赠额覆盖 $30；当期会员费仍是 $100，剩余赠额也不可提现。若主要用 Codex 而不开发 API 应用，不能据此估算升级后省下 $100。核对 [开发者平台账单](https://platform.openai.com/settings/organization/billing/overview) 中的赠额记录，而不是单看按正常费率统计的用量报表。
