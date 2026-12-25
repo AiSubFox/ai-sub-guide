@@ -1,46 +1,75 @@
-# ChatGPT、Claude、Gemini 会员充值 · Gemini 拼车 教程合集
+# ChatGPT Plus / Pro 充值指南｜Codex、Claude、Gemini 订阅对比
 
-买 AI 会员前，先确认自己要解决什么问题。写代码时额度不够、想给原账号续费、几个人想分摊订阅费，这三种情况要看的条件不同。
+**2026 年 12 月更新** · ChatGPT 会员开通与续费、Pro 档位选择、Codex 额度、第三方代充流程图解，以及 Claude、Gemini、Grok 的订阅攻略。
 
-| 想办什么 | 先看哪一项 |
+[查看 GPT 套餐报价](https://gptpro.shop/gpt-price/) · [完整充值图文教程](./docs/gptpro-photo-guide.md) · [查询订单](https://gptpro.shop/order-query/) · [多商家比价目录](https://github.com/AiSubFox/awesome-ai-subs)
+
+## ChatGPT 会员价格与套餐选择
+
+以下是 **2026-12-26 GPTPro 页面展示价**（人民币 / 月），不是 OpenAI 官方定价或全网最低价承诺。购买资格、库存、地区、渠道手续费和实际应付金额以当时页面及结算为准。
+
+| 套餐 | 页面展示价 | 适合什么需求 |
+| --- | ---: | --- |
+| [ChatGPT Go](https://gptpro.shop/gpt-price/?plan=go) | ¥33.33 起 | 日常轻量使用 |
+| [ChatGPT Plus](https://gptpro.shop/gpt-price/?plan=plus) | ¥119.98 起 | 写作、学习、代码与日常任务 |
+| [ChatGPT Pro 100](https://gptpro.shop/gptpro/) | ¥666.66 | 更频繁的复杂任务与代码研究 |
+| [ChatGPT Pro 200](https://gptpro.shop/gptpro/) | ¥1,088.69 | 高频开发和较重的研究任务 |
+| [ChatGPT Pro 500](https://gptpro.shop/gptpro/) | ¥3,331.62 起 | 多任务并行和更高用量 |
+
+> 先确认需要的是个人订阅、Codex 额外使用量，还是开发者 API 余额。这三项不是同一个产品。
+
+[Plus 与 Pro 用量完整对比](./docs/chatgpt-pro.md) · [Codex 额度、点数和重置说明](./docs/codex.md) · [实际订阅成本计算](./docs/cost.md)
+
+## GPT 充值流程：先看实际页面
+
+1. 核对自己的 ChatGPT 账号、当前订阅渠道及到期日；优先选择官方订阅。
+2. 选择符合账号资格的套餐及地区规格。
+3. 如果独立选择第三方服务，先查看商品条件、应付金额、退款规则与账号安全风险。
+4. 凭商城订单号核对交付状态；已扣款却显示待支付时先查记录，不要重复付钱。
+5. 回到 ChatGPT 官网核对订阅状态、账单和到期日。
+
+<p align="center"><img src="assets/gptpro-guide/actual-01-plans.jpg" alt="GPTPro 真实套餐选择页面（2026-12-26）" width="600"></p>
+
+[查看四张真实页面截图及完整步骤 →](./docs/gptpro-photo-guide.md)
+
+**账号安全提醒：** 商城查单密码与 ChatGPT、邮箱密码不同。不要向第三方提供登录密码、验证码、完整 Session、Cookie 或令牌；遇到此类要求应停止，改用官方订阅。已发生暴露时，请看[处理步骤](./docs/safety.md)。
+
+## 其他 AI 订阅指南
+
+| 想办理的项目 | 对比或教程 |
 | --- | --- |
-| [ChatGPT 会员充值](./docs/chatgpt-plus.md) | Plus 怎么开通、代充后在哪里查订单、怎样避免重复续费 |
-| [Claude 订阅](./docs/claude-grok.md#claude-订阅) | Pro、Max、Ultra 怎么选，Claude Code 从哪里扣费 |
-| [Gemini 个人订阅](./docs/gemini-sharing.md#gemini-个人订阅) | 怎么开通 Google AI Pro，什么时候值得升到 Ultra 5x 或 20x |
-| [Gemini 拼车](./docs/gemini-sharing.md#gemini-拼车) | Pro 家庭共享、Ultra 20x 五人分摊，进组前查什么 |
-| [反重力 Antigravity 拼车](./docs/antigravity.md) | 编程额度、AI 点数和下次重置时间分别怎么看 |
-| [Grok 订阅](./docs/claude-grok.md#哪里可以取消续费) | SuperGrok、X Premium 和统一订阅各在哪里续费或取消 |
+| ChatGPT Plus / Pro 会员开通、续费 | [网页版、App 和第三方方式的区别](./docs/chatgpt-plus.md) |
+| ChatGPT Pro 100、200、500 | [价格、用量及档位怎么选](./docs/chatgpt-pro.md) |
+| Codex 编程额度 | [使用量、点数、重置时间](./docs/codex.md) |
+| Claude Pro / Max / Ultra | [订阅、Claude Code 与 API 计费](./docs/claude-grok.md#claude-订阅) |
+| Gemini 个人订阅 | [Google AI Pro、Ultra 5x / 20x 指南](./docs/gemini-sharing.md#gemini-个人订阅) |
+| Gemini 家庭共享与拼车 | [资格、共享额度和费用](./docs/gemini-sharing.md#gemini-拼车) |
+| Antigravity | [反重力编程额度、点数及重置](./docs/antigravity.md) |
+| Grok | [SuperGrok、X Premium 及订阅管理](./docs/claude-grok.md#哪里可以取消续费) |
+| Apple 礼品卡 | [土耳其礼品卡与订阅续费须知](./docs/apple-gift-card.md) |
 
-需要比较各家报价时，可以查看 [AiSubFox 公开订阅比价目录](https://github.com/AiSubFox/awesome-ai-subs)，或打开 [ChatGPT Plus 比价](https://aisubfox.com/plan/plus)、[Claude Pro 比价](https://aisubfox.com/plan/claude)、[Gemini Pro 比价](https://aisubfox.com/plan/gemini)。先确认本人账号、首购或续费条件及实付总价，再决定购买渠道。
+## 常见问题
 
-本指南由 [GPTPro](https://gptpro.shop/) 维护。GPTPro 提供第三方 AI 订阅服务，与各产品的官方服务商无隶属关系。
+| 问题 | 应该先做什么 |
+| --- | --- |
+| Plus 与 Pro 选择哪个？ | 根据任务频率和用量选择，而不是仅看档位名称。 |
+| 已有会员，可以提前续费或升级吗？ | 先核对旧订阅的付款平台、到期日期和新商品资格，不要默认支持叠加。 |
+| 付款后没到账怎么办？ | [确认付款记录、订单交付和账户状态](./docs/delivery.md)，已扣款先查单，不要重新付款。 |
+| 同一个月扣了两次钱怎么办？ | [按两张收据核对付款渠道和账期](./docs/billing.md)。 |
+| 不小心提交了 Session 或 Cookie？ | [立即采取账号安全措施](./docs/safety.md)，不要公开账号凭证。 |
+| 第三方充值能保证没有封号风险吗？ | 不能。任何方式都有具体条款和资格限制；官方渠道优先，不交付敏感凭据。 |
+| 想比较所有商家而不仅是 GPTPro？ | 查看 [AiSubFox 多商家订阅比价](https://github.com/AiSubFox/awesome-ai-subs)。报价、地区、期限、售后需要分别核实。 |
 
-## Claude 订阅怎么选？
+## Claude、Gemini、Grok 如何选择？
 
-偶尔用 Claude 写作、读文件或修改代码，可以先看 Pro。如果聊天和 Claude Code 都在用同一个会员账号，先查两边合计用了多少额度。经常在项目中途碰到上限，再比较 Max 和 Ultra。用 API 密钥运行的任务要单独查开发者账单。
+- **Claude：** 先看聊天和 Claude Code 的真实使用量，再比较 Pro、Max 与 Ultra。API 调用另计费。
+- **Gemini：** 先核实 Google One 方案、家庭共享资格及下次扣款日；分别观察 Gemini、Antigravity 和 Flow 用量。
+- **Grok：** 区分独立 SuperGrok 和 X Premium 的订阅渠道、额度及续费方式。
+- **家庭共享：** 分摊金额相等不代表每个人自动拥有相等的使用配额。进组前还需核实地区资格、换组限制、共享权益和售后条件。
 
-## Gemini 个人订阅怎么开通？
+[ChatGPT Plus 多商家比价](https://aisubfox.com/plan/plus) · [Claude Pro 比价](https://aisubfox.com/plan/claude) · [Gemini Pro 比价](https://aisubfox.com/plan/gemini)
 
-用常用的 Google 账号打开 Google One，先看当前方案、家庭共享权益和下次扣款日。日常写作、整理文件可以先看 Google AI Pro。需要更高用量时，查清是 Gemini、Antigravity 还是 Flow 先用完，再比较 Ultra 5x 和 20x。
+## 关于本指南
 
-## Gemini 拼车怎么算？
+由 [GPTPro](https://gptpro.shop/) 维护，GPTPro 是独立第三方 AI 订阅服务平台，与 OpenAI、Google、Anthropic、xAI 等各官方服务商无隶属关系。优先查看官方订阅入口及条款，第三方报价会变化。本仓库维护日期、实用排查方法及真实来源，网站源码不公开。
 
-以 Ultra 20x 五人组为例，费用可以平分，共享用量却不会自动给每个人预留五分之一。主要用 Gemini 做研究、用反重力写代码、用 Flow 生成视频，需要核对的额度各不相同。
-
-- **先查资格**。使用各自的 Google 账号，检查家庭组所在国家或地区和上次换组时间。
-- **再查用量**。问清哪些权益可以共享、谁能看到余量、额度耗尽后何时恢复。
-- **最后算费用**。核对每人实付、服务期限和续费价。需要等成团时，先说好未成团如何处理。
-
-## ChatGPT Plus 和 Pro 买哪个？
-
-第一次开通 ChatGPT 会员，在网页版登录自己的账号，点头像 → 升级套餐，核对月费后付款。给原账号续费，先回原付款平台看下次扣款日。自动续费正常时，无需再买一次。
-
-- 经常在赶工时用完额度，可以[比较 Plus 和 Pro 100、200、500 的月费和用量](./docs/chatgpt-pro.md)。
-- 只差几次编程任务，先[查 Codex 的重置时间和点数余额](./docs/codex.md)。
-- 考虑按月、按季或按年付，先[算实际使用期间的总成本](./docs/cost.md)。计划用礼品卡付款，先看[土耳其 Apple 礼品卡能否用于续费](./docs/apple-gift-card.md)。
-
-## 付款后没到账怎么办？
-
-- [ChatGPT 充值后仍显示 Free](./docs/delivery.md)，先核对付款记录、订单交付和会员状态。
-- [同一个月扣了两次钱](./docs/billing.md)，用两张收据核对账期和退款渠道。
-- [代充时发出了 Session 或 Cookie](./docs/safety.md)，请立即退出所有设备并检查账号。不要在公开讨论区贴订单号或登录凭证。
