@@ -16,6 +16,14 @@
 
 5x 和 20x 描述的是部分工具相对 Pro 的用量配额上限，不能据此推算每次任务能处理的文件大小或视频时长。
 
+### Google AI 每月开发者赠额什么时候到账？
+
+2026 年 12 月 25 日核对 [Google Developer Program 官方福利说明](https://developers.google.com/profile/help/benefits)：符合条件的 Google AI Pro 每月有 $10、Ultra 5x 有 $40、Ultra 20x 有 $100 的开发者 Cloud 赠额（美元）。可用于符合条件的 Gemini API、AI Studio 等 Google Cloud 服务，不能抵个人会员费，也不能把赠额当成 Antigravity 的共享 AI 点数。
+
+- 用订阅所在的账号打开 [开发者福利页](https://developers.google.com/profile/help/benefits)，确认福利入口及实际领取状态，然后选择正确的 Cloud Billing 账单账户。预付费账单可能需要先完成官方要求的初始预付款，具体金额以页面为准。参见 [Google Developer Program FAQ](https://developers.google.com/profile/help/faq)。
+- 月度发放日从首次激活开发者福利的日期计算，不一定和会员扣款日相同。比如 12 月 25 日激活，下一次应在 1 月 25 日发放，而不是 1 月 1 日。每笔 Cloud 赠额在发放一年后到期，已兑换金额不能移到其他账单账户。
+- 可以在福利页设置未来赠额自动应用至同一有效账单账户；这与自动充值不是一回事。不要把一个家庭方案宣传为每个成员都能领取同额赠额，实际资格应在自己的账号核对。
+
 ## Gemini 拼车
 
 “拼车”常指几个人分摊一份方案。Google One 家庭共享有自己的成员资格和权益规则。先区分家庭成员使用各自的账号，还是几个人共用一个登录账号。不要向他人提供密码、验证码或登录会话。
