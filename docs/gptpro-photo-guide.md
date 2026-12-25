@@ -2,13 +2,13 @@
 
 **2026-12-26 实际网页截图**。以下以 GPTPro 的 Pro 100 新开通商品为例，图片来自自有公开页面，不是模拟图。未生成或支付订单，也不展示任何真实客户信息。其他方案可能有不同资格和交付方式。
 
-[查看全部价格](https://gptpro.shop/gpt-price/) · [返回套餐对照](../README.md) · [官方订阅说明](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)
+> **付款前停止条件：** GPTPro 是独立第三方服务，不是 OpenAI 官方网站。本图解示例的 Pro 100 商品，以及报价页所列两种 Plus 交付方式，公开说明均要求完整登录 Session。不要付款购买需要提交此类敏感凭据的规格，也不要提供 ChatGPT 或邮箱登录密码、验证码、完整 Session、Cookie 或令牌。优先使用 [ChatGPT 官方订阅](https://chatgpt.com/)，[OpenAI 账号安全说明](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites)。本图解仅记录公开页面，不建议按该商品的交付路径操作。
 
-> GPTPro 是独立第三方服务，不是 OpenAI 官方网站。优先考虑官方订阅。第三方交付可能要求敏感会话信息：不要提供 ChatGPT 或邮箱登录密码、验证码、完整 Session、Cookie 或令牌；遇到此类要求先停止，改走官方渠道。
+[查看报价（仅供比较）](https://gptpro.shop/gpt-price/) · [返回套餐对照](../README.md) · [官方订阅说明](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus)
 
 ## 1. 确认账号资格，再选套餐
 
-打开 [ChatGPT Pro 专区](https://gptpro.shop/gptpro/)，核对是新开通还是已有订阅升级。下图所示 Pro 100 智利区规格要求无有效订阅的个人 Free 账号、电脑操作。**截图价格仅代表当时网页展示，实时金额以结算为准。**
+打开 [ChatGPT Pro 专区](https://gptpro.shop/gptpro/)，核对是新开通还是已有订阅升级。下图所示 Pro 100 智利区规格要求无有效订阅的个人 Free 账号、电脑操作。**该示例商品还要求登录会话，因此不要购买此规格；仅用于说明页面如何核对价格。** 截图价格仅代表当时网页展示。
 
 <p align="center"><img src="../assets/gptpro-guide/actual-01-plans.jpg" width="600" alt="实际 Pro 套餐及地区选择"></p>
 

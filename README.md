@@ -2,19 +2,21 @@
 
 **2026 年 12 月更新** · ChatGPT 会员开通与续费、Pro 档位选择、Codex 额度、第三方代充流程图解，以及 Claude、Gemini、Grok 的订阅攻略。
 
-[查看 GPT 套餐报价](https://gptpro.shop/gpt-price/) · [完整充值图文教程](./docs/gptpro-photo-guide.md) · [查询订单](https://gptpro.shop/order-query/) · [多商家比价目录](https://github.com/AiSubFox/awesome-ai-subs)
+> **付款前先确认账号安全：** 优先使用 [ChatGPT 官方订阅](https://chatgpt.com/)；如果交付需要提交登录密码、验证码、完整 Session、Cookie 或令牌，请不要付款或提供凭据。GPTPro 报价页所列两种 Plus 交付方式及示例 Pro 100 商品说明均要求完整登录 Session，因此不应作为无需敏感凭据的充值方式。此为公开商品说明，未实付验证；其他规格的交付要求需逐项核实。详见 [OpenAI 账号凭据保护说明](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites)。
+
+[查看 GPT 套餐报价（仅供比较）](https://gptpro.shop/gpt-price/) · [真实页面图文说明](./docs/gptpro-photo-guide.md) · [查询已购订单](https://gptpro.shop/order-query/) · [多商家比价目录](https://github.com/AiSubFox/awesome-ai-subs)
 
 ## ChatGPT 会员价格与套餐选择
 
 以下是 **2026-12-26 GPTPro 页面展示价**（人民币 / 月），不是 OpenAI 官方定价或全网最低价承诺。购买资格、库存、地区、渠道手续费和实际应付金额以当时页面及结算为准。
 
-| 套餐 | 页面展示价 | 适合什么需求 |
-| --- | ---: | --- |
-| [ChatGPT Go](https://gptpro.shop/gpt-price/?plan=go) | ¥33.33 起 | 日常轻量使用 |
-| [ChatGPT Plus](https://gptpro.shop/gpt-price/?plan=plus) | ¥119.98 起 | 写作、学习、代码与日常任务 |
-| [ChatGPT Pro 100](https://gptpro.shop/gptpro/) | ¥666.66 | 更频繁的复杂任务与代码研究 |
-| [ChatGPT Pro 200](https://gptpro.shop/gptpro/) | ¥1,088.69 | 高频开发和较重的研究任务 |
-| [ChatGPT Pro 500](https://gptpro.shop/gptpro/) | ¥3,331.62 起 | 多任务并行和更高用量 |
+| 套餐 | 页面展示价 | 报价地区示例 | 适合什么需求 |
+| --- | ---: | --- | --- |
+| [ChatGPT Go](https://gptpro.shop/gpt-price/?plan=go) | ¥33.33 起 | 埃及 | 日常轻量使用 |
+| [ChatGPT Plus](https://gptpro.shop/gpt-price/?plan=plus) | ¥119.98 起 | 菲律宾 | 写作、学习、代码与日常任务 |
+| [ChatGPT Pro 100](https://gptpro.shop/gptpro/) | ¥666.66 | 智利 | 更频繁的复杂任务与代码研究 |
+| [ChatGPT Pro 200](https://gptpro.shop/gptpro/) | ¥1,088.69 | 菲律宾 | 高频开发和较重的研究任务 |
+| [ChatGPT Pro 500](https://gptpro.shop/gptpro/) | ¥3,331.62 起 | 智利 | 多任务并行和更高用量 |
 
 > 先确认需要的是个人订阅、Codex 额外使用量，还是开发者 API 余额。这三项不是同一个产品。
 
@@ -24,7 +26,7 @@
 
 1. 核对自己的 ChatGPT 账号、当前订阅渠道及到期日；优先选择官方订阅。
 2. 选择符合账号资格的套餐及地区规格。
-3. 如果独立选择第三方服务，先查看商品条件、应付金额、退款规则与账号安全风险。
+3. 如果独立选择第三方服务，先查交付是否涉及敏感登录凭据，再核对商品条件、应付金额及退款规则；存在凭据要求时停止，不付款。
 4. 凭商城订单号核对交付状态；已扣款却显示待支付时先查记录，不要重复付钱。
 5. 回到 ChatGPT 官网核对订阅状态、账单和到期日。
 
