@@ -22,6 +22,10 @@
 
 赶在重置前交付，可先看用量页有没有[可用的储备重置机会](https://help.openai.com/zh-hans-cn/articles/20001498-how-resets-work-in-codex)，确认覆盖范围和有效期。使用后重新查看下次刷新时间，原来的日期可能改变。若打算保留点数，先暂停任务。按 [OpenAI 的点数计费规则](https://help.openai.com/zh-hans-cn/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business)，关掉自动充值后，继续运行仍可能消耗已有余额。
 
+**自动重置和储备重置不叠加。** 根据 [OpenAI 官方重置规则](https://help.openai.com/en/articles/20001498-how-resets-work-in-codex)，符合活动条件的自动重置无需手动领取。若刚使用储备重置，随后发生覆盖同一额度的自动重置，该额度只恢复到 100%，不会变成 200%，已使用的储备重置也不退回；未使用的储备重置及其有效期保持原样。任务可以等待且储备重置未临近到期时，先看实际 Usage 再决定是否使用。并非每个账号或所有额度都能享受活动。
+
+在桌面端「设置 → 用量与账单 → 重置历史」可以核对储备重置的领取和使用记录；自动重置不显示在这份历史中。没有记录不意味着活动未生效，应检查当前账号、工作区、实际剩余额度和下次恢复时间。
+
 ## 还有三次代码审查，今天要买多少点？
 
 1. 在 ChatGPT 桌面端选择 Codex，进入「设置 → 用量与账单 → 分析」。按[官方用量查询步骤](https://help.openai.com/zh-hans-cn/articles/11369540-using-codex-with-your-chatgpt-plan)打开额度历史记录，选中上次审查的日期，只看 Codex。
