@@ -2,7 +2,7 @@
 
 **2026 年 12 月更新** · ChatGPT 会员开通与续费、Pro 档位选择、Codex 额度、第三方代充流程图解，以及 Claude、Gemini、Grok 的订阅攻略。
 
-> **付款前先确认账号安全：** 优先使用 [ChatGPT 官方订阅](https://chatgpt.com/)；如果交付需要提交登录密码、验证码、完整 Session、Cookie 或令牌，请不要付款或提供凭据。GPTPro 报价页所列两种 Plus 交付方式及示例 Pro 100 商品说明均要求完整登录 Session，因此不应作为无需敏感凭据的充值方式。此为公开商品说明，未实付验证；其他规格的交付要求需逐项核实。详见 [OpenAI 账号凭据保护说明](https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites)。
+> **账号安全**　GPTPro 公开说明显示，两种 Plus 交付方式和本指南示例中的 Pro 100 均要求完整登录会话（Session）。持有会话的人可能以你的身份访问账号。请勿向第三方提供登录密码、验证码、Session、Cookie 或令牌。遇到这类要求，请停止操作，改用 [ChatGPT 官方订阅](https://chatgpt.com/)。以上信息来自商品说明，未实付验证。[OpenAI 账号安全指南](https://help.openai.com/en/articles/8304786-how-can-i-keep-my-openai-accounts-secure)
 
 [查看 GPT 套餐报价（仅供比较）](https://gptpro.shop/gpt-price/) · [真实页面图文说明](./docs/gptpro-photo-guide.md) · [查询已购订单](https://gptpro.shop/order-query/) · [多商家比价目录](https://github.com/AiSubFox/awesome-ai-subs)
 
@@ -26,7 +26,7 @@
 
 1. 核对自己的 ChatGPT 账号、当前订阅渠道及到期日；优先选择官方订阅。
 2. 选择符合账号资格的套餐及地区规格。
-3. 如果独立选择第三方服务，先查交付是否涉及敏感登录凭据，再核对商品条件、应付金额及退款规则；存在凭据要求时停止，不付款。
+3. 核对交付方式、含手续费的总价和退款条件。只选择无需向第三方提供登录凭据的方式。
 4. 凭商城订单号核对交付状态；已扣款却显示待支付时先查记录，不要重复付钱。
 5. 回到 ChatGPT 官网核对订阅状态、账单和到期日。
 
